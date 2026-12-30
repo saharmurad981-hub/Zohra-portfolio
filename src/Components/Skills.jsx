@@ -26,7 +26,7 @@ const skills = [
 
 {
   name: "Figma",
-  icon: Figma,
+  icon: Palette,
   level: "Core strength",
 },
   {
