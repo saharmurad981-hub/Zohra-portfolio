@@ -1,6 +1,5 @@
 
 import { motion } from "motion/react";
-
 import {
   Image,
   Palette,
@@ -11,10 +10,8 @@ import {
   Braces,
   Monitor,
   Languages,
-  Figma,
   PenTool,
 } from "lucide-react";
-
 const skills = [
   {
     name: "Adobe Photoshop",
@@ -27,7 +24,7 @@ const skills = [
   level: "Core strength",
 },
 
- {
+{
   name: "Figma",
   icon: Figma,
   level: "Core strength",
