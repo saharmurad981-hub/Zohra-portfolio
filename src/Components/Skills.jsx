@@ -1,5 +1,6 @@
 
 import { motion } from "motion/react";
+
 import {
   Image,
   Palette,
@@ -10,6 +11,8 @@ import {
   Braces,
   Monitor,
   Languages,
+  Figma,
+  PenTool,
 } from "lucide-react";
 
 const skills = [
@@ -18,6 +21,17 @@ const skills = [
     icon: Image,
     level: "Professional skill",
   },
+{
+  name: "Adobe Illustrator",
+  icon: PenTool,
+  level: "Core strength",
+},
+
+ {
+  name: "Figma",
+  icon: Figma,
+  level: "Core strength",
+},
   {
     name: "Creative Visual Design",
     icon: Palette,
